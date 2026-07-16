@@ -73,8 +73,16 @@ body {
     gap: 50px;
     overflow: hidden;
     background:
-        radial-gradient(circle at 90% 20%, #b7e4c7 0, transparent 35%),
-        linear-gradient(135deg, #effaf1, #d8f3dc);
+        radial-gradient(
+            circle at 90% 20%,
+            #b7e4c7 0,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #effaf1,
+            #d8f3dc
+        );
 }
 
 .portada-contenido {
@@ -206,13 +214,16 @@ body {
 }
 
 @keyframes flotar {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0);
     }
 
     50% {
         transform: translateY(-15px);
     }
+
 }
 
 .seccion {
@@ -312,7 +323,10 @@ body {
     place-items: center;
     border-radius: 30px;
     background:
-        linear-gradient(rgba(18, 55, 42, 0.1), rgba(18, 55, 42, 0.1)),
+        linear-gradient(
+            rgba(18, 55, 42, 0.1),
+            rgba(18, 55, 42, 0.1)
+        ),
         #cde9d4;
 }
 
@@ -322,7 +336,13 @@ body {
     height: 340px;
     padding: 25px;
     text-align: center;
-    background: linear-gradient(90deg, #9b6b43, #bc8a5f, #93603c);
+    background:
+        linear-gradient(
+            90deg,
+            #9b6b43,
+            #bc8a5f,
+            #93603c
+        );
     border: 8px solid #754728;
     border-radius: 8px;
     box-shadow: 18px 22px 30px rgba(0, 0, 0, 0.2);
@@ -509,7 +529,8 @@ form textarea:focus {
 
 .integrantes {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns:
+        repeat(auto-fit, minmax(210px, 1fr));
     gap: 22px;
 }
 
@@ -536,7 +557,12 @@ form textarea:focus {
     font-size: 28px;
     font-weight: bold;
     border-radius: 50%;
-    background: linear-gradient(135deg, var(--verde), var(--verde-claro));
+    background:
+        linear-gradient(
+            135deg,
+            var(--verde),
+            var(--verde-claro)
+        );
 }
 
 .integrante h3 {
@@ -566,6 +592,7 @@ footer h2 {
 }
 
 @media (max-width: 900px) {
+
     .enlaces {
         display: none;
     }
@@ -595,12 +622,10 @@ footer h2 {
         height: 360px;
     }
 
-    .integrantes {
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
 @media (max-width: 600px) {
+
     .portada {
         padding: 65px 20px;
     }
@@ -628,4 +653,5 @@ footer h2 {
     .seccion {
         padding: 70px 18px;
     }
+
 }
